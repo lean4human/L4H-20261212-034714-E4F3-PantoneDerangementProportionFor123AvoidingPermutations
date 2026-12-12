@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-034714-E4F3-PantoneDerangementProportionFor123AvoidingPermutations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $A_n$ be the number of permutations of $[n]=\\{1,\\ldots,n\\}$ that avoid the classical pattern $123$. Let $D_n$ count those permutations that are derangements. Pantone conjectures that\n\n$$\\lim_{n\\to\\infty}\\frac{D_n}{A_n}=\\frac{9}{16}.$$",
+          "title": "Pantone’s conjecture on the limiting derangement proportion for 123-avoiding permutations",
+          "value": "The conjecture specifies the limiting probability that a uniformly chosen permutation of a given length has no fixed points when it avoids the increasing pattern of length three."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $A_n$ 为 $[n]=\\{1,\\ldots,n\\}$ 上避免经典模式 $123$ 的置换数，令 $D_n$ 为其中错排的个数。Pantone 猜想\n\n$$\\lim_{n\\to\\infty}\\frac{D_n}{A_n}=\\frac{9}{16}.$$",
+          "title": "Pantone 关于避免 123 的置换中错排极限比例的猜想",
+          "value": "这个猜想给出均匀选取的定长置换在避免长度为三的递增模式时恰无固定点的极限概率。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jay Pantone"
+        ],
+        "locator": "ArXiv version two, Section Four, page sixteen, Conjecture Four dot One",
+        "path": "README.md",
+        "prior_credit": "Vatter credits Jay Pantone for the proposed limit, obtained by applying differential approximants to the first two hundred terms under an assumed asymptotic form. Vatter reports Sergi Elizalde’s exact enumeration in terms of the count with two fixed points and his comparison with the avoidance class counted by the Fine numbers.",
+        "revision": "87280b2cd2720419a12b86399fe7a14c75355edf",
+        "sha256": "5ac89641b225cb601395e3259729e27e48f5df4f9dff8977fc4101aa450280ff"
+      },
+      "state": "preparing",
+      "target_digest": "46746510cc4e4833ec7198bb9404ccd4e3607f2867f2bcc0a60eef6a146f6607"
+    }
+  }
 }
