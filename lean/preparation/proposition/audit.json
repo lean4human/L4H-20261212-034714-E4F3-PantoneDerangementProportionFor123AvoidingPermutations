@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For lengths below three no strictly increasing triple of indices exists, so avoidance is automatic.",
+      "clause": "classical-avoidance",
+      "conclusion": "The predicate classifies exactly the permutations avoiding the increasing pattern of length three.",
+      "definitions": "An occurrence requires strict increase in both positions and their images. Negating the existence of such a triple is classical avoidance.",
+      "dependencies": "Strict order on the finite ordinal corresponds to the usual order of positions and values via the shift of labels.",
+      "hypotheses": "The map under consideration is a permutation, so the usual relative-order definition applies to a subsequence of distinct values.",
+      "nonvacuity": "The decreasing permutation satisfies the predicate for every length because two increasing positions already give decreasing images.",
+      "quantifiers": "For each length and permutation, exclusion applies to every triple of positions in the same finite ordinal.",
+      "scope_and_credit": "Vatter’s basic definitions on pages two and three define containment by an order-isomorphic subsequence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The predicate holds for the empty permutation. At length one the unique permutation has a fixed point.",
+      "clause": "fixed-point-free",
+      "conclusion": "The predicate selects exactly the permutations without a fixed point.",
+      "definitions": "A fixed point means equality between the image of an index and that index. A derangement has no such equality.",
+      "dependencies": "This is ordinary equality in the finite ordinal and the predicate uses no result from asymptotic enumeration.",
+      "hypotheses": "The position and its image belong to the same finite ordinal, and shifting both by one preserves their equality relation.",
+      "nonvacuity": "At length two the transposition is an avoider with no fixed point. A zero numerator at another length is a valid count.",
+      "quantifiers": "The inequality between image and position is required for every index at the given length.",
+      "scope_and_credit": "Vatter recalls the no-fixed-point definition at the transition from page thirteen to page fourteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length zero the unique empty permutation contributes to both counts. At length one the unique permutation contributes only to the denominator.",
+      "clause": "counts",
+      "conclusion": "The corresponding cardinalities are the total number of avoiders and the number of derangements among them.",
+      "definitions": "The first filter gives the avoidance class and the second selects its fixed-point-free members.",
+      "dependencies": "The construction uses finite permutations and finite set filters. Its definition directly counts the paper’s objects.",
+      "hypotheses": "Both counts refer to the same length and the second filter ranges over the first finite set.",
+      "nonvacuity": "Reversal supplies an avoider at every length. A finite subset count for the numerator is defined at every length.",
+      "quantifiers": "For each length, the universal finite set enumerates all bijections of the finite ordinal exactly once.",
+      "scope_and_credit": "The count ratio is the proportion in Pantone’s conjecture. Vatter’s section on proportions identifies the class size with the Catalan count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length zero the denominator is one, since the sole empty permutation satisfies the avoidance predicate.",
+      "clause": "positive-denominator",
+      "conclusion": "The count is positive, so real division gives the ordinary fraction of avoiders that are derangements.",
+      "definitions": "The denominator is the real coercion of the cardinality of the class of permutations satisfying classical avoidance.",
+      "dependencies": "Cardinality of a nonempty finite set is positive and its real coercion preserves positivity.",
+      "hypotheses": "The finite ordinal can be reversed at every length, and reversal has no triple with strictly increasing images.",
+      "nonvacuity": "The reversal is a witness in the filtered finite set. Its presence gives positivity as a consequence of the definitions.",
+      "quantifiers": "The positivity argument applies at each length of the denominator sequence, including zero.",
+      "scope_and_credit": "The frozen manuscript makes the denominator argument explicit. The source likewise describes the denominator by the positive Catalan count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The added initial length zero has no effect on convergence at infinity, since the positive lengths form a tail.",
+      "clause": "limiting-value",
+      "conclusion": "The target states convergence of the real quotient to nine sixteenths, asserting the full existence and value in the positive direction.",
+      "definitions": "The expression divides the real cardinality of the fixed-point-free subset by that of the whole avoidance class.",
+      "dependencies": "Mathlib’s real neighborhoods and natural-number at-top filter express the usual convergence of a real sequence.",
+      "hypotheses": "The denominator is always positive by reversal. No conjectural asymptotic expansion is needed as a premise of the target.",
+      "nonvacuity": "There are avoidance permutations at every length, so the ratio describes a genuine sequence of proportions in the unit interval.",
+      "quantifiers": "Natural lengths tend to infinity through the at-top filter, covering every sufficiently large positive integer.",
+      "scope_and_credit": "Vatter attributes the full limit conjecture to Jay Pantone on page sixteen. The preceding differential approximants supply numerical motivation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4e9c3b9c378078b36737813acf0cd664b99c7794a33fda9b700ab3cc7b6e4e14",
+  "repository": "lean4human/L4H-20261212-034714-E4F3-PantoneDerangementProportionFor123AvoidingPermutations",
+  "reviewer_operation": "site-review-CoE6SGGBdkQ0EgrHQ3Hx_0DjMbfEnNRmzidaIZYv-RM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Vatter’s second arXiv version defines classical avoidance and derangements on pages two through three and thirteen through fourteen. On page sixteen Conjecture Four dot One specifies the proportion of derangements in the class avoiding the increasing pattern of length three and its limit of nine sixteenths. The two finite filters and real-valued limit encode the whole claim. The reversal gives positive denominators at every length and the inclusion of length zero has no effect on convergence. The paragraph that precedes the conjecture presents Pantone’s numerical motivation, and the separate questions on the same page concern other avoidance classes or quantify over classes.",
+  "source_digest": "5ac89641b225cb601395e3259729e27e48f5df4f9dff8977fc4101aa450280ff",
+  "target_id": "proposition"
+}
