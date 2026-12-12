@@ -24,6 +24,30 @@
           "value": "这个猜想给出均匀选取的定长置换在避免长度为三的递增模式时恰无固定点的极限概率。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty permutation belongs to both finite sets at length zero. The extra term at zero leaves the limit on the positive-length tail intact. At lengths one and two every permutation avoids the pattern, and the fixed-point condition still decides the numerator.",
+        "correspondence": {
+          "conclusion": "The real quotient converges to nine sixteenths as length tends to infinity. The frozen proposition asserts existence of this limit with its specified value.",
+          "correspondence": "Shifting every position and value down by one identifies the paper’s one-based permutations with permutations of the Lean finite ordinal, preserving strict comparisons and fixed points. The two filters and cardinalities then compute the two counts in the statement.",
+          "definitions": "An occurrence is a strictly increasing triple of values in strictly increasing positions. Classical avoidance excludes every such triple. A derangement has no fixed position, and the numerator counts derangements inside the same avoidance class.",
+          "hypotheses": "The ratio is taken on all lengths in the natural-number tail. A decreasing permutation belongs to the avoidance class at every length, so the denominator is positive. The asymptotic premise used for Pantone’s numerical estimate adds no hypothesis to the conjecture.",
+          "reviewer": "site-review-CoE6SGGBdkQ0EgrHQ3Hx_0DjMbfEnNRmzidaIZYv-RM",
+          "scope": "The statement concerns the single classical avoidance class in Pantone’s conjecture. Vatter’s questions about the pattern two-three-one, convergence for arbitrary classes, and extremal attainable limits have their own source positions.",
+          "source_statement": "This is Jay Pantone’s Conjecture Four dot One as recorded by Vincent Vatter in Section Four on page sixteen of the second arXiv version. It concerns derangements among permutations avoiding the increasing pattern of length three."
+        },
+        "dependencies": "The target uses Mathlib finite permutations, finite sets, natural and real numbers, and filter convergence. The conjecture’s formal statement is independent of the Catalan enumeration and the numerical extrapolation.",
+        "domains": "The length is natural, the positions and values belong to the finite ordinal of that length, and the two finite cardinalities are coerced to real numbers for the quotient.",
+        "evidence": {
+          "audit_sha256": "48fb97c6dad8e01e6d9f1f8baa7e4c4b9d9f00b686e169fe8299ffe61f796a42",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4e9c3b9c378078b36737813acf0cd664b99c7794a33fda9b700ab3cc7b6e4e14"
+        },
+        "nonvacuity": "Reversal of the ordered finite set is a decreasing permutation. Its image inequalities rule out any increasing triple and supply an element of the denominator set at every length, including zero.",
+        "preparer": "site-publication-87280b2cd2720419a12b86399fe7a14c75355edf",
+        "reviewer": "site-review-CoE6SGGBdkQ0EgrHQ3Hx_0DjMbfEnNRmzidaIZYv-RM",
+        "source_sha256": "5ac89641b225cb601395e3259729e27e48f5df4f9dff8977fc4101aa450280ff",
+        "target_digest": "46746510cc4e4833ec7198bb9404ccd4e3607f2867f2bcc0a60eef6a146f6607"
+      },
       "source": {
         "authors": [
           "Jay Pantone"
@@ -34,7 +58,7 @@
         "revision": "87280b2cd2720419a12b86399fe7a14c75355edf",
         "sha256": "5ac89641b225cb601395e3259729e27e48f5df4f9dff8977fc4101aa450280ff"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "46746510cc4e4833ec7198bb9404ccd4e3607f2867f2bcc0a60eef6a146f6607"
     }
   }
