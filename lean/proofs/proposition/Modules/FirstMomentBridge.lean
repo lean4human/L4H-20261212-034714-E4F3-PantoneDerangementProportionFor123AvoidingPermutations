@@ -1,6 +1,6 @@
-import Modules.BJS
-import Modules.CatalanLimits
-import Modules.MidpointDyck
+import BJS
+import CatalanLimits
+import MidpointDyck
 
 open Filter
 open scoped BigOperators Topology

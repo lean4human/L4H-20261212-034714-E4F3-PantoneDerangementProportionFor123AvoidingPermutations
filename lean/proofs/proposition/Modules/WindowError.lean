@@ -1,4 +1,4 @@
-import Modules.WindowRatios
+import WindowRatios
 
 open DyckStep
 

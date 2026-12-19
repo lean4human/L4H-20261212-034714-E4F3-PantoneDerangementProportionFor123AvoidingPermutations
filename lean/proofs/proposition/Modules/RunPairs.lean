@@ -1,5 +1,5 @@
-import Modules.ValleyCount
-import Modules.CompositionCounts
+import ValleyCount
+import CompositionCounts
 
 open DyckStep
 

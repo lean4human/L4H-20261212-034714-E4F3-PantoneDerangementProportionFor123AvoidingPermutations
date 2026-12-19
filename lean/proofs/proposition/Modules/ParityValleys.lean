@@ -1,4 +1,4 @@
-import Modules.WordConcentration
+import WordConcentration
 
 open DyckStep
 open scoped Classical BigOperators

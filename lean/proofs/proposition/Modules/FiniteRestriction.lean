@@ -1,4 +1,4 @@
-import Modules.FiniteHoeffding
+import FiniteHoeffding
 
 open scoped Classical
 

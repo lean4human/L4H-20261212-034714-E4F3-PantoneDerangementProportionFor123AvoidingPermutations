@@ -1,4 +1,4 @@
-import Modules.WindowCoordinates
+import WindowCoordinates
 
 open DyckStep
 

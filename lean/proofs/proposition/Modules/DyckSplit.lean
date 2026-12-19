@@ -1,4 +1,4 @@
-import Modules.BinomialBounds
+import BinomialBounds
 
 open DyckStep
 

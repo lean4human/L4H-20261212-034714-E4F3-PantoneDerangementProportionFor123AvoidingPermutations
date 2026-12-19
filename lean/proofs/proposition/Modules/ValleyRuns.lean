@@ -1,4 +1,4 @@
-import Modules.MidpointDyck
+import MidpointDyck
 
 open DyckStep
 

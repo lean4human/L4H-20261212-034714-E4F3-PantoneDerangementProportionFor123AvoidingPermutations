@@ -1,4 +1,4 @@
-import Modules.DyckMomentError
+import DyckMomentError
 
 open Filter
 open scoped Topology

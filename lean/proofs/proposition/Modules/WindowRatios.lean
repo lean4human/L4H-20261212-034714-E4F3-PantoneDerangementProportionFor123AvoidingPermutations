@@ -1,5 +1,5 @@
-import Modules.WindowValleyCounts
-import Modules.RunComposition
+import WindowValleyCounts
+import RunComposition
 
 open DyckStep
 

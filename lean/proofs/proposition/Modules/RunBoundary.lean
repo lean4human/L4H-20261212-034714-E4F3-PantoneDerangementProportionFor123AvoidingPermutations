@@ -1,4 +1,4 @@
-import Modules.WindowClass
+import WindowClass
 
 open DyckStep
 

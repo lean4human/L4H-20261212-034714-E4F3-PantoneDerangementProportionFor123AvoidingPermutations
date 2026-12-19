@@ -1,4 +1,4 @@
-import Modules.PaddedRuns
+import PaddedRuns
 
 open DyckStep
 

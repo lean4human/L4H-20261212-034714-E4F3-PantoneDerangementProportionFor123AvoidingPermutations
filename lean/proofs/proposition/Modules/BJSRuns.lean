@@ -1,5 +1,5 @@
-import Modules.BJSData
-import Modules.ValleyRuns
+import BJSData
+import ValleyRuns
 
 namespace Pantone
 

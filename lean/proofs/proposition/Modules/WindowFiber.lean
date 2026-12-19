@@ -1,5 +1,5 @@
-import Modules.WindowKey
-import Modules.FiberError
+import WindowKey
+import FiberError
 
 open DyckStep
 open scoped Classical

@@ -1,4 +1,4 @@
-import Modules.BJSRuns
+import BJSRuns
 
 open DyckStep
 

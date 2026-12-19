@@ -1,5 +1,5 @@
-import Modules.WindowError
-import Modules.DyckTails
+import WindowError
+import DyckTails
 
 open DyckStep
 open scoped Classical

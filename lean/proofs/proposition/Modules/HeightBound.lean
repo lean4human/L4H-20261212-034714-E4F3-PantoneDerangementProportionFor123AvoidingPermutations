@@ -1,5 +1,5 @@
-import Modules.DyckSplit
-import Modules.CatalanLimits
+import DyckSplit
+import CatalanLimits
 
 namespace Pantone
 

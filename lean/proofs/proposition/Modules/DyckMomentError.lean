@@ -1,4 +1,4 @@
-import Modules.WindowFiber
+import WindowFiber
 
 open scoped Classical
 

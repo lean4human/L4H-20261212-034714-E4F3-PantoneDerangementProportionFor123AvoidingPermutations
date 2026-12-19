@@ -1,4 +1,4 @@
-import Modules.ParityValleys
+import ParityValleys
 
 open DyckStep
 open scoped Classical BigOperators

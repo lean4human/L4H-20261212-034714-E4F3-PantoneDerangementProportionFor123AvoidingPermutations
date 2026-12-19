@@ -1,5 +1,5 @@
 import Target
-import Modules.SecondMomentFinal
+import SecondMomentFinal
 
 open Filter
 open scoped Topology

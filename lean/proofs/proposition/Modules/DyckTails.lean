@@ -1,5 +1,5 @@
-import Modules.WindowTails
-import Modules.LowHeight
+import WindowTails
+import LowHeight
 
 open DyckStep
 open scoped Classical

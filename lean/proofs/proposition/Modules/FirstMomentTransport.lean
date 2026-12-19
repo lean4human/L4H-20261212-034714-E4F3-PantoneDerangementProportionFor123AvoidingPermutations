@@ -1,5 +1,5 @@
-import Modules.FirstMomentBridge
-import Modules.BJSRuns
+import FirstMomentBridge
+import BJSRuns
 
 open Filter DyckStep
 open scoped BigOperators Topology

@@ -1,5 +1,5 @@
-import Modules.WindowScale
-import Modules.FirstMomentFinal
+import WindowScale
+import FirstMomentFinal
 
 open Filter
 open scoped Topology Classical

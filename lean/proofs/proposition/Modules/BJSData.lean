@@ -1,4 +1,4 @@
-import Modules.BJS
+import BJS
 
 namespace Pantone
 

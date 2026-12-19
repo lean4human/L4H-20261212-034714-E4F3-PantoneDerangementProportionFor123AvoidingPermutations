@@ -1,4 +1,4 @@
-import Modules.WindowReplace
+import WindowReplace
 
 open DyckStep
 

@@ -1,4 +1,4 @@
-import Modules.BallotFormula
+import BallotFormula
 
 namespace Pantone
 

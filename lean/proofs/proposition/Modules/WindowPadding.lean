@@ -1,4 +1,4 @@
-import Modules.RunPairs
+import RunPairs
 
 open DyckStep
 

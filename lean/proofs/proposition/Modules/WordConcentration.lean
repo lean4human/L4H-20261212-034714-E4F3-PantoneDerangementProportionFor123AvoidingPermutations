@@ -1,5 +1,5 @@
-import Modules.FiniteRestriction
-import Modules.ValleyCount
+import FiniteRestriction
+import ValleyCount
 
 open DyckStep MeasureTheory
 open scoped Classical BigOperators

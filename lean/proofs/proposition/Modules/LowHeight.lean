@@ -1,4 +1,4 @@
-import Modules.HeightBound
+import HeightBound
 
 open DyckStep
 open scoped BigOperators

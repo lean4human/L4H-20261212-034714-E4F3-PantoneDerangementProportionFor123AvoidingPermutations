@@ -1,4 +1,4 @@
-import Modules.PaddedCounts
+import PaddedCounts
 
 open DyckStep
 

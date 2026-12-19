@@ -1,4 +1,4 @@
-import Modules.FiniteReduction
+import FiniteReduction
 
 open Filter
 open scoped BigOperators Topology

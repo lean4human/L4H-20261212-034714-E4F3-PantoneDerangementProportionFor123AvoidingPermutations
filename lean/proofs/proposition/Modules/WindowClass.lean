@@ -1,4 +1,4 @@
-import Modules.WindowPadding
+import WindowPadding
 
 open DyckStep
 

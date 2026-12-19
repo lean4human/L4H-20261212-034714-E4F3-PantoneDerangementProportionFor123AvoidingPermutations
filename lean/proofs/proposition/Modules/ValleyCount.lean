@@ -1,4 +1,4 @@
-import Modules.WindowInvariant
+import WindowInvariant
 
 open DyckStep
 
